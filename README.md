@@ -1,3 +1,6 @@
+## 🌐 Live Demo
+
+[Click here to view WeatherNow](https://shrutipatode44-code.github.io/WeatherNow/)
 # 🌤️ WeatherNow – Weather Forecast Application
 
 WeatherNow is a responsive weather application built using HTML, CSS, and JavaScript. It provides real-time weather information and a 5-day weather forecast for different cities.
