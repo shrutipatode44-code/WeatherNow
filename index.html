@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Weather <span>Now</span></div>
+        <button id="themeToggle" class="theme-toggle">
+    🌙 Night Mode
+</button>
+        <div class="live-status">Live Weather • Real Time </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Check the Weather</h1>
+            <p>Search for any city and get live weather updates!</p>
+            <form class="search-box" id="searchForm">
+                <input type="text" id="cityInput" placeholder="Enter city name..."
+                required>
+
+                <button type="submit"> 🔍 Search</button>
+            </form>
+        </section>
+
+        <section class="weather-card" id="weatherCard">
+            <div class="weather-main">
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+                    <div class="temperature-info">
+                        <h2 id="temperature">26°C</h2>
+                        <h3 id="condition">Partly Cloudy</h3>
+                        <p id="cityName">📍 Pune, India</p>
+                    </div>
+                </div>
+                <div class="weather-details">
+                    <div class="details">
+                        <span>💧</span>
+                        <div>
+                            <p>Humidity</p>
+                            <h3 id="humidity">68%</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="details">
+                        <span>💨</span>
+                        <div>
+                            <p>Wind Speed</p>
+                            <h3 id="windSpeed">12 km/h</h3>
+                        </div>
+                    </div>
+
+                    <div class="details">
+                        <span>🌡️</span>
+                        <div>
+                            <p>Feels Like</p>
+                            <h3 id="feelsLike">28°C</h3>
+                        </div>
+                    </div>
+                    
+                </div>
+            
+        </section>
+
+        
+<section class="forecast">
+
+    <h2>5-Day Forecast</h2>
+
+    <div class="forecast-container" id="forecastContainer">
+
+        <!-- Forecast cards will be added by JavaScript -->
+
+        <p>Loading forecast...</p>
+
+    </div>
+
+</section>
+
+    </main>
+
+<footer>
+    <p>Made with ❤️ by Shruti Patode 
+    WeatherNow | Built using HTML, CSS & JavaScript</p>
+</footer>
+    <script src="script.js" ></script>
+</body>
+</html>
