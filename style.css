@@ -62,12 +62,13 @@ body.night-mode {
 }
 
 .logo {
-    font-size: 32px;
+    font-size: 34px;
     font-weight: bold;
 }
 
 .logo span {
-    color: #ffd43b;
+    color: #ffc800;
+    -webkit-text-stroke: 1.2px rgb(250, 141, 16);
 }
 
 .live-status {
